@@ -1,0 +1,40 @@
+From fa0aa1befdf2a26c2eb8694c1094d20b8a078f26 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Fri, 27 Nov 2026 21:39:00 +0200
+Subject: [PATCH] fix(fonts): fix fonts to work in styles
+
+Change-Id: Ibaf79bf2fa68ac249bbf7fb189592c4109b57c7f
+---
+ fonts/JetBrainsMono/AndroidManifest.xml | 2 +-
+ fonts/OpenDyslexic/AndroidManifest.xml  | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/fonts/JetBrainsMono/AndroidManifest.xml b/fonts/JetBrainsMono/AndroidManifest.xml
+index 1acfe90..2cdf210 100644
+--- a/fonts/JetBrainsMono/AndroidManifest.xml
++++ b/fonts/JetBrainsMono/AndroidManifest.xml
+@@ -16,7 +16,7 @@
+  */
+ -->
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+-    package="com.android.theme.font.cocon"
++    package="com.android.theme.font.jetbrainsmono"
+     android:versionCode="1"
+     android:versionName="1.0">
+     <overlay android:targetPackage="android"
+diff --git a/fonts/OpenDyslexic/AndroidManifest.xml b/fonts/OpenDyslexic/AndroidManifest.xml
+index 3a7712e..afb3529 100644
+--- a/fonts/OpenDyslexic/AndroidManifest.xml
++++ b/fonts/OpenDyslexic/AndroidManifest.xml
+@@ -16,7 +16,7 @@
+  */
+ -->
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+-    package="com.android.theme.font.googlesans"
++    package="com.android.theme.font.opendyslexic"
+     android:versionCode="1"
+     android:versionName="1.0">
+     <overlay android:targetPackage="android"
+-- 
+2.56.1
+
