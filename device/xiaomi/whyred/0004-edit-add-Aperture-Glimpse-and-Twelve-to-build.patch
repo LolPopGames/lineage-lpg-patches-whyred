@@ -1,0 +1,30 @@
+From ed89084bb1c9d3eaf14c955527f86eecc37fe613 Mon Sep 17 00:00:00 2001
+From: LolPopGames <lolpopgames@noreply.codeberg.org>
+Date: Fri, 27 Nov 2026 22:46:23 +0200
+Subject: [PATCH] edit: add Aperture, Glimpse and Twelve to build
+
+Change-Id: I7b1b08573915a24d7a17c424a67f6f98b1000f87
+---
+ device.mk | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/device.mk b/device.mk
+index b2d4788..4da7bfc 100644
+--- a/device.mk
++++ b/device.mk
+@@ -61,6 +61,12 @@ PRODUCT_PACKAGES += \
+ PRODUCT_PACKAGES += \
+     WhyredWifiOverlay
+ 
++# Camera, Gallery and Music Player
++PRODUCT_PACKAGES += \
++    Aperture \
++    Glimpse \
++    Twelve
++
+ # LolPopGames' OTA-updates
+ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+     lineage.updater.uri=https://raw.githubusercontent.com/LolPopGames/lineage-ota-{device}/master/api/v1/{type}
+-- 
+2.56.1
+

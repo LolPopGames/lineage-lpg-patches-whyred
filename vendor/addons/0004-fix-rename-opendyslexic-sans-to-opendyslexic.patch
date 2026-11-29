@@ -1,0 +1,28 @@
+From d548036d72a1ad3b8c81f24ae70ed3b5a83b3de5 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 21:42:03 +0200
+Subject: [PATCH] fix: rename opendyslexic-sans to opendyslexic
+
+Change-Id: I6461aaa41f5b7111a1a56f83743941f0f6ff253e
+---
+ prebuilt/product/etc/fonts_customization.xml | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/prebuilt/product/etc/fonts_customization.xml b/prebuilt/product/etc/fonts_customization.xml
+index dc2763a..576c78a 100644
+--- a/prebuilt/product/etc/fonts_customization.xml
++++ b/prebuilt/product/etc/fonts_customization.xml
+@@ -259,8 +259,8 @@
+        <font weight="700" style="normal">OpenDyslexic-Bold.otf</font>
+        <font weight="700" style="italic">OpenDyslexic-BoldItalic.otf</font>
+     </family>
+-    <alias name="opendyslexic-regular" to="opendyslexic-sans" weight="400" />
+-    <alias name="opendyslexic-bold" to="opendyslexic-sans" weight="700" />
++    <alias name="opendyslexic-regular" to="opendyslexic" weight="400" />
++    <alias name="opendyslexic-bold" to="opendyslexic" weight="700" />
+ 
+     <!-- Oswald -->
+     <family customizationType="new-named-family" name="oswald">
+-- 
+2.56.1
+

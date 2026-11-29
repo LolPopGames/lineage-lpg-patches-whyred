@@ -1,0 +1,33 @@
+From 9563e29d382a4016deac1cd963bc868a80a978b6 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 21:43:02 +0200
+Subject: [PATCH] feat: add JetBrainsMono and OpenDyslexic fonts
+
+Change-Id: I363992d4ac39b7d25043abc6a4cf33515aba7c1a
+---
+ config/lineage.mk | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/config/lineage.mk b/config/lineage.mk
+index 2f510f99..d208316b 100644
+--- a/config/lineage.mk
++++ b/config/lineage.mk
+@@ -57,6 +57,7 @@ PRODUCT_PACKAGES += \
+     GoogleSansFont \
+     GrandHotelFont \
+     HarmonyFont \
++	JetBrainsMonoFont \
+     LatoFont \
+     LGSmartGothicFont \
+     LinotteFont \
+@@ -65,6 +66,7 @@ PRODUCT_PACKAGES += \
+     NunitoFont \
+     OneplusSansFont \
+     OneplusSlateFont \
++	OpenDyslexicFont \
+     OswaldFont \
+     QuandoFont \
+     RedressedFont \
+-- 
+2.56.1
+
