@@ -1,0 +1,26 @@
+From f695b79ed2a0ec2c50a59fe0e8e1b593bffb01fc Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 21:59:51 +0200
+Subject: [PATCH] fix; fix to use BUILD_USERNAME instead of USER
+
+Change-Id: I9011a4192c05afcf676dffb84fc9f298b59a0442
+---
+ core/version_defaults.mk | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/core/version_defaults.mk b/core/version_defaults.mk
+index 0e89ee38d5..5ef6a2a97a 100644
+--- a/core/version_defaults.mk
++++ b/core/version_defaults.mk
+@@ -267,7 +267,7 @@ ifndef BUILD_ID
+   # If there is no BUILD_ID set, make it obvious.
+   BUILD_ID := UNKNOWN
+ endif
+-BUILD_ID := lineage-rev-18.1-$(shell date -u +%Y%m%d)-UNOFFICIAL-whyred-signed-by-$(USER)
++BUILD_ID := lineage-rev-18.1-$(shell date -u +%Y%m%d)-UNOFFICIAL-whyred-signed-by-$(BUILD_USERNAME)
+ .KATI_READONLY := BUILD_ID
+ 
+ ifndef BUILD_DATETIME
+-- 
+2.56.1
+
