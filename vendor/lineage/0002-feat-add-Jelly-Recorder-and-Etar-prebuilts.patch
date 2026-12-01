@@ -1,0 +1,40 @@
+From e02b743e1aac5afe64505e086d3ccc3402f292c4 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 02:10:54 +0200
+Subject: [PATCH] feat: add Jelly,Recorder and Etar prebuilts
+
+Change-Id: I1a02a59096fc0a8168b64416eb13e838312131ae
+---
+ config/common_full.mk   | 2 +-
+ config/common_mobile.mk | 4 ++--
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/config/common_full.mk b/config/common_full.mk
+index 67bfa73c..22f1e426 100644
+--- a/config/common_full.mk
++++ b/config/common_full.mk
+@@ -5,4 +5,4 @@ PRODUCT_SIZE := full
+ 
+ # Recorder
+ PRODUCT_PACKAGES += \
+-    Recorder
++    Recorder_prebuilt
+diff --git a/config/common_mobile.mk b/config/common_mobile.mk
+index a8d071bc..b21106aa 100644
+--- a/config/common_mobile.mk
++++ b/config/common_mobile.mk
+@@ -9,9 +9,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
+ # Apps
+ PRODUCT_PACKAGES += \
+     Backgrounds \
+-    Etar \
++    Etar_prebuilt \
+     ExactCalculator \
+-    Jelly \
++    Jelly_prebuilt \
+     Profiles \
+     Seedvault
+ 
+-- 
+2.56.1
+
