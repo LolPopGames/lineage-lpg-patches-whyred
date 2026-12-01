@@ -1,0 +1,63 @@
+From e95eab233ab3555402818fcbe2100cd958266e04 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 02:11:51 +0200
+Subject: [PATCH] chore: add "prefer" option
+
+Change-Id: Ib677b1232a6e37e86b6f3b345be614de81c538ec
+---
+ Android.bp | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/Android.bp b/Android.bp
+index 8735eb1..95ce487 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -33,6 +33,7 @@ android_app_import {
+     ],
+     apk: "Aperture20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+ 
+ // Gallery
+@@ -49,6 +50,7 @@ android_app_import {
+     ],
+     apk: "Glimpse20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+ 
+ // Music
+@@ -64,6 +66,7 @@ android_app_import {
+     ],
+     apk: "Twelve20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+ 
+ // Browser
+@@ -78,6 +81,7 @@ android_app_import {
+     ],
+     apk: "Jelly20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+ 
+ // Recorder
+@@ -92,6 +96,7 @@ android_app_import {
+     ],
+     apk: "Recorder20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+ 
+ // Calendar
+@@ -106,4 +111,5 @@ android_app_import {
+     ],
+     apk: "Etar20261130-signed-by-lpg.apk",
+     presigned: true,
++    prefer: true,
+ }
+-- 
+2.56.1
+
