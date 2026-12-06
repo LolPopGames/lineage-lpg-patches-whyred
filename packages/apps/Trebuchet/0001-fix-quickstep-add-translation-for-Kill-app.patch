@@ -1,0 +1,1104 @@
+From 97901ce81ad83dfb461506d2cac40087a8709521 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Sun, 6 Dec 2026 15:40:51 +0200
+Subject: [PATCH] fix(quickstep): add translation for "Kill app"
+
+Change-Id: I19fb46bf577979623665755d315dc4b8438d4b64
+---
+ quickstep/res/values-af/cr_strings.xml        | 5 +++++
+ quickstep/res/values-am/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ar/cr_strings.xml        | 5 +++++
+ quickstep/res/values-as/cr_strings.xml        | 5 +++++
+ quickstep/res/values-az/cr_strings.xml        | 5 +++++
+ quickstep/res/values-b+sr+Latn/cr_strings.xml | 5 +++++
+ quickstep/res/values-be/cr_strings.xml        | 5 +++++
+ quickstep/res/values-bg/cr_strings.xml        | 5 +++++
+ quickstep/res/values-bn/cr_strings.xml        | 5 +++++
+ quickstep/res/values-bs/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ca/cr_strings.xml        | 5 +++++
+ quickstep/res/values-cs/cr_strings.xml        | 5 +++++
+ quickstep/res/values-da/cr_strings.xml        | 5 +++++
+ quickstep/res/values-de/cr_strings.xml        | 5 +++++
+ quickstep/res/values-el/cr_strings.xml        | 5 +++++
+ quickstep/res/values-en-rAU/cr_strings.xml    | 5 +++++
+ quickstep/res/values-en-rCA/cr_strings.xml    | 5 +++++
+ quickstep/res/values-en-rGB/cr_strings.xml    | 5 +++++
+ quickstep/res/values-en-rIN/cr_strings.xml    | 5 +++++
+ quickstep/res/values-en-rXC/cr_strings.xml    | 5 +++++
+ quickstep/res/values-es-rUS/cr_strings.xml    | 5 +++++
+ quickstep/res/values-es/cr_strings.xml        | 5 +++++
+ quickstep/res/values-et/cr_strings.xml        | 5 +++++
+ quickstep/res/values-eu/cr_strings.xml        | 5 +++++
+ quickstep/res/values-fa/cr_strings.xml        | 5 +++++
+ quickstep/res/values-fi/cr_strings.xml        | 5 +++++
+ quickstep/res/values-fr-rCA/cr_strings.xml    | 5 +++++
+ quickstep/res/values-fr/cr_strings.xml        | 5 +++++
+ quickstep/res/values-gl/cr_strings.xml        | 5 +++++
+ quickstep/res/values-gu/cr_strings.xml        | 5 +++++
+ quickstep/res/values-hi/cr_strings.xml        | 5 +++++
+ quickstep/res/values-hr/cr_strings.xml        | 5 +++++
+ quickstep/res/values-hu/cr_strings.xml        | 5 +++++
+ quickstep/res/values-hy/cr_strings.xml        | 5 +++++
+ quickstep/res/values-in/cr_strings.xml        | 5 +++++
+ quickstep/res/values-is/cr_strings.xml        | 5 +++++
+ quickstep/res/values-it/cr_strings.xml        | 5 +++++
+ quickstep/res/values-iw/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ja/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ka/cr_strings.xml        | 5 +++++
+ quickstep/res/values-kk/cr_strings.xml        | 5 +++++
+ quickstep/res/values-km/cr_strings.xml        | 5 +++++
+ quickstep/res/values-kn/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ko/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ky/cr_strings.xml        | 5 +++++
+ quickstep/res/values-lo/cr_strings.xml        | 5 +++++
+ quickstep/res/values-lt/cr_strings.xml        | 5 +++++
+ quickstep/res/values-lv/cr_strings.xml        | 5 +++++
+ quickstep/res/values-mk/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ml/cr_strings.xml        | 5 +++++
+ quickstep/res/values-mn/cr_strings.xml        | 5 +++++
+ quickstep/res/values-mr/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ms/cr_strings.xml        | 5 +++++
+ quickstep/res/values-my/cr_strings.xml        | 5 +++++
+ quickstep/res/values-nb/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ne/cr_strings.xml        | 5 +++++
+ quickstep/res/values-nl/cr_strings.xml        | 5 +++++
+ quickstep/res/values-or/cr_strings.xml        | 5 +++++
+ quickstep/res/values-pa/cr_strings.xml        | 5 +++++
+ quickstep/res/values-pl/cr_strings.xml        | 5 +++++
+ quickstep/res/values-pt-rPT/cr_strings.xml    | 5 +++++
+ quickstep/res/values-pt/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ro/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ru/cr_strings.xml        | 5 +++++
+ quickstep/res/values-si/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sk/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sl/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sq/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sr/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sv/cr_strings.xml        | 5 +++++
+ quickstep/res/values-sw/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ta/cr_strings.xml        | 5 +++++
+ quickstep/res/values-te/cr_strings.xml        | 5 +++++
+ quickstep/res/values-th/cr_strings.xml        | 5 +++++
+ quickstep/res/values-tl/cr_strings.xml        | 5 +++++
+ quickstep/res/values-tr/cr_strings.xml        | 5 +++++
+ quickstep/res/values-uk/cr_strings.xml        | 5 +++++
+ quickstep/res/values-ur/cr_strings.xml        | 5 +++++
+ quickstep/res/values-uz/cr_strings.xml        | 5 +++++
+ quickstep/res/values-vi/cr_strings.xml        | 5 +++++
+ quickstep/res/values-zh-rCN/cr_strings.xml    | 5 +++++
+ quickstep/res/values-zh-rHK/cr_strings.xml    | 5 +++++
+ quickstep/res/values-zh-rTW/cr_strings.xml    | 5 +++++
+ quickstep/res/values-zu/cr_strings.xml        | 5 +++++
+ 84 files changed, 420 insertions(+)
+ create mode 100644 quickstep/res/values-af/cr_strings.xml
+ create mode 100644 quickstep/res/values-am/cr_strings.xml
+ create mode 100644 quickstep/res/values-ar/cr_strings.xml
+ create mode 100644 quickstep/res/values-as/cr_strings.xml
+ create mode 100644 quickstep/res/values-az/cr_strings.xml
+ create mode 100644 quickstep/res/values-b+sr+Latn/cr_strings.xml
+ create mode 100644 quickstep/res/values-be/cr_strings.xml
+ create mode 100644 quickstep/res/values-bg/cr_strings.xml
+ create mode 100644 quickstep/res/values-bn/cr_strings.xml
+ create mode 100644 quickstep/res/values-bs/cr_strings.xml
+ create mode 100644 quickstep/res/values-ca/cr_strings.xml
+ create mode 100644 quickstep/res/values-cs/cr_strings.xml
+ create mode 100644 quickstep/res/values-da/cr_strings.xml
+ create mode 100644 quickstep/res/values-de/cr_strings.xml
+ create mode 100644 quickstep/res/values-el/cr_strings.xml
+ create mode 100644 quickstep/res/values-en-rAU/cr_strings.xml
+ create mode 100644 quickstep/res/values-en-rCA/cr_strings.xml
+ create mode 100644 quickstep/res/values-en-rGB/cr_strings.xml
+ create mode 100644 quickstep/res/values-en-rIN/cr_strings.xml
+ create mode 100644 quickstep/res/values-en-rXC/cr_strings.xml
+ create mode 100644 quickstep/res/values-es-rUS/cr_strings.xml
+ create mode 100644 quickstep/res/values-es/cr_strings.xml
+ create mode 100644 quickstep/res/values-et/cr_strings.xml
+ create mode 100644 quickstep/res/values-eu/cr_strings.xml
+ create mode 100644 quickstep/res/values-fa/cr_strings.xml
+ create mode 100644 quickstep/res/values-fi/cr_strings.xml
+ create mode 100644 quickstep/res/values-fr-rCA/cr_strings.xml
+ create mode 100644 quickstep/res/values-fr/cr_strings.xml
+ create mode 100644 quickstep/res/values-gl/cr_strings.xml
+ create mode 100644 quickstep/res/values-gu/cr_strings.xml
+ create mode 100644 quickstep/res/values-hi/cr_strings.xml
+ create mode 100644 quickstep/res/values-hr/cr_strings.xml
+ create mode 100644 quickstep/res/values-hu/cr_strings.xml
+ create mode 100644 quickstep/res/values-hy/cr_strings.xml
+ create mode 100644 quickstep/res/values-in/cr_strings.xml
+ create mode 100644 quickstep/res/values-is/cr_strings.xml
+ create mode 100644 quickstep/res/values-it/cr_strings.xml
+ create mode 100644 quickstep/res/values-iw/cr_strings.xml
+ create mode 100644 quickstep/res/values-ja/cr_strings.xml
+ create mode 100644 quickstep/res/values-ka/cr_strings.xml
+ create mode 100644 quickstep/res/values-kk/cr_strings.xml
+ create mode 100644 quickstep/res/values-km/cr_strings.xml
+ create mode 100644 quickstep/res/values-kn/cr_strings.xml
+ create mode 100644 quickstep/res/values-ko/cr_strings.xml
+ create mode 100644 quickstep/res/values-ky/cr_strings.xml
+ create mode 100644 quickstep/res/values-lo/cr_strings.xml
+ create mode 100644 quickstep/res/values-lt/cr_strings.xml
+ create mode 100644 quickstep/res/values-lv/cr_strings.xml
+ create mode 100644 quickstep/res/values-mk/cr_strings.xml
+ create mode 100644 quickstep/res/values-ml/cr_strings.xml
+ create mode 100644 quickstep/res/values-mn/cr_strings.xml
+ create mode 100644 quickstep/res/values-mr/cr_strings.xml
+ create mode 100644 quickstep/res/values-ms/cr_strings.xml
+ create mode 100644 quickstep/res/values-my/cr_strings.xml
+ create mode 100644 quickstep/res/values-nb/cr_strings.xml
+ create mode 100644 quickstep/res/values-ne/cr_strings.xml
+ create mode 100644 quickstep/res/values-nl/cr_strings.xml
+ create mode 100644 quickstep/res/values-or/cr_strings.xml
+ create mode 100644 quickstep/res/values-pa/cr_strings.xml
+ create mode 100644 quickstep/res/values-pl/cr_strings.xml
+ create mode 100644 quickstep/res/values-pt-rPT/cr_strings.xml
+ create mode 100644 quickstep/res/values-pt/cr_strings.xml
+ create mode 100644 quickstep/res/values-ro/cr_strings.xml
+ create mode 100644 quickstep/res/values-ru/cr_strings.xml
+ create mode 100644 quickstep/res/values-si/cr_strings.xml
+ create mode 100644 quickstep/res/values-sk/cr_strings.xml
+ create mode 100644 quickstep/res/values-sl/cr_strings.xml
+ create mode 100644 quickstep/res/values-sq/cr_strings.xml
+ create mode 100644 quickstep/res/values-sr/cr_strings.xml
+ create mode 100644 quickstep/res/values-sv/cr_strings.xml
+ create mode 100644 quickstep/res/values-sw/cr_strings.xml
+ create mode 100644 quickstep/res/values-ta/cr_strings.xml
+ create mode 100644 quickstep/res/values-te/cr_strings.xml
+ create mode 100644 quickstep/res/values-th/cr_strings.xml
+ create mode 100644 quickstep/res/values-tl/cr_strings.xml
+ create mode 100644 quickstep/res/values-tr/cr_strings.xml
+ create mode 100644 quickstep/res/values-uk/cr_strings.xml
+ create mode 100644 quickstep/res/values-ur/cr_strings.xml
+ create mode 100644 quickstep/res/values-uz/cr_strings.xml
+ create mode 100644 quickstep/res/values-vi/cr_strings.xml
+ create mode 100644 quickstep/res/values-zh-rCN/cr_strings.xml
+ create mode 100644 quickstep/res/values-zh-rHK/cr_strings.xml
+ create mode 100644 quickstep/res/values-zh-rTW/cr_strings.xml
+ create mode 100644 quickstep/res/values-zu/cr_strings.xml
+
+diff --git a/quickstep/res/values-af/cr_strings.xml b/quickstep/res/values-af/cr_strings.xml
+new file mode 100644
+index 000000000..a25ebd103
+--- /dev/null
++++ b/quickstep/res/values-af/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Beëindig</string>
++
++</resources>
+diff --git a/quickstep/res/values-am/cr_strings.xml b/quickstep/res/values-am/cr_strings.xml
+new file mode 100644
+index 000000000..be9c1a9cc
+--- /dev/null
++++ b/quickstep/res/values-am/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">መተግበሪያውን ዝጋ</string>
++
++</resources>
+diff --git a/quickstep/res/values-ar/cr_strings.xml b/quickstep/res/values-ar/cr_strings.xml
+new file mode 100644
+index 000000000..07721566d
+--- /dev/null
++++ b/quickstep/res/values-ar/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">إنهاء</string>
++
++</resources>
+diff --git a/quickstep/res/values-as/cr_strings.xml b/quickstep/res/values-as/cr_strings.xml
+new file mode 100644
+index 000000000..0a387436d
+--- /dev/null
++++ b/quickstep/res/values-as/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">এপ বন্ধ কৰক</string>
++
++</resources>
+diff --git a/quickstep/res/values-az/cr_strings.xml b/quickstep/res/values-az/cr_strings.xml
+new file mode 100644
+index 000000000..601f85ae9
+--- /dev/null
++++ b/quickstep/res/values-az/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Bağla</string>
++
++</resources>
+diff --git a/quickstep/res/values-b+sr+Latn/cr_strings.xml b/quickstep/res/values-b+sr+Latn/cr_strings.xml
+new file mode 100644
+index 000000000..7df67ea1d
+--- /dev/null
++++ b/quickstep/res/values-b+sr+Latn/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Zatvori</string>
++
++</resources>
+diff --git a/quickstep/res/values-be/cr_strings.xml b/quickstep/res/values-be/cr_strings.xml
+new file mode 100644
+index 000000000..7dfabc663
+--- /dev/null
++++ b/quickstep/res/values-be/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Спыніць</string>
++
++</resources>
+diff --git a/quickstep/res/values-bg/cr_strings.xml b/quickstep/res/values-bg/cr_strings.xml
+new file mode 100644
+index 000000000..210b844fe
+--- /dev/null
++++ b/quickstep/res/values-bg/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Спри</string>
++
++</resources>
+diff --git a/quickstep/res/values-bn/cr_strings.xml b/quickstep/res/values-bn/cr_strings.xml
+new file mode 100644
+index 000000000..191e13cbd
+--- /dev/null
++++ b/quickstep/res/values-bn/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">অ্যাপ বন্ধ করুন</string>
++
++</resources>
+diff --git a/quickstep/res/values-bs/cr_strings.xml b/quickstep/res/values-bs/cr_strings.xml
+new file mode 100644
+index 000000000..7df67ea1d
+--- /dev/null
++++ b/quickstep/res/values-bs/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Zatvori</string>
++
++</resources>
+diff --git a/quickstep/res/values-ca/cr_strings.xml b/quickstep/res/values-ca/cr_strings.xml
+new file mode 100644
+index 000000000..747a7e458
+--- /dev/null
++++ b/quickstep/res/values-ca/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Tanca</string>
++
++</resources>
+diff --git a/quickstep/res/values-cs/cr_strings.xml b/quickstep/res/values-cs/cr_strings.xml
+new file mode 100644
+index 000000000..620b6ece7
+--- /dev/null
++++ b/quickstep/res/values-cs/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Ukončit</string>
++
++</resources>
+diff --git a/quickstep/res/values-da/cr_strings.xml b/quickstep/res/values-da/cr_strings.xml
+new file mode 100644
+index 000000000..0b47d38b8
+--- /dev/null
++++ b/quickstep/res/values-da/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Luk app</string>
++
++</resources>
+diff --git a/quickstep/res/values-de/cr_strings.xml b/quickstep/res/values-de/cr_strings.xml
+new file mode 100644
+index 000000000..9e999b905
+--- /dev/null
++++ b/quickstep/res/values-de/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Beenden</string>
++
++</resources>
+diff --git a/quickstep/res/values-el/cr_strings.xml b/quickstep/res/values-el/cr_strings.xml
+new file mode 100644
+index 000000000..303068e64
+--- /dev/null
++++ b/quickstep/res/values-el/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Τερματισμός</string>
++
++</resources>
+diff --git a/quickstep/res/values-en-rAU/cr_strings.xml b/quickstep/res/values-en-rAU/cr_strings.xml
+new file mode 100644
+index 000000000..e5b404477
+--- /dev/null
++++ b/quickstep/res/values-en-rAU/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kill app</string>
++
++</resources>
+diff --git a/quickstep/res/values-en-rCA/cr_strings.xml b/quickstep/res/values-en-rCA/cr_strings.xml
+new file mode 100644
+index 000000000..e5b404477
+--- /dev/null
++++ b/quickstep/res/values-en-rCA/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kill app</string>
++
++</resources>
+diff --git a/quickstep/res/values-en-rGB/cr_strings.xml b/quickstep/res/values-en-rGB/cr_strings.xml
+new file mode 100644
+index 000000000..e5b404477
+--- /dev/null
++++ b/quickstep/res/values-en-rGB/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kill app</string>
++
++</resources>
+diff --git a/quickstep/res/values-en-rIN/cr_strings.xml b/quickstep/res/values-en-rIN/cr_strings.xml
+new file mode 100644
+index 000000000..e5b404477
+--- /dev/null
++++ b/quickstep/res/values-en-rIN/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kill app</string>
++
++</resources>
+diff --git a/quickstep/res/values-en-rXC/cr_strings.xml b/quickstep/res/values-en-rXC/cr_strings.xml
+new file mode 100644
+index 000000000..e5b404477
+--- /dev/null
++++ b/quickstep/res/values-en-rXC/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kill app</string>
++
++</resources>
+diff --git a/quickstep/res/values-es-rUS/cr_strings.xml b/quickstep/res/values-es-rUS/cr_strings.xml
+new file mode 100644
+index 000000000..c311a98bf
+--- /dev/null
++++ b/quickstep/res/values-es-rUS/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Cerrar</string>
++
++</resources>
+diff --git a/quickstep/res/values-es/cr_strings.xml b/quickstep/res/values-es/cr_strings.xml
+new file mode 100644
+index 000000000..c311a98bf
+--- /dev/null
++++ b/quickstep/res/values-es/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Cerrar</string>
++
++</resources>
+diff --git a/quickstep/res/values-et/cr_strings.xml b/quickstep/res/values-et/cr_strings.xml
+new file mode 100644
+index 000000000..ff153e8c4
+--- /dev/null
++++ b/quickstep/res/values-et/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Sulge</string>
++
++</resources>
+diff --git a/quickstep/res/values-eu/cr_strings.xml b/quickstep/res/values-eu/cr_strings.xml
+new file mode 100644
+index 000000000..f0ad1fdd5
+--- /dev/null
++++ b/quickstep/res/values-eu/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Amaitu</string>
++
++</resources>
+diff --git a/quickstep/res/values-fa/cr_strings.xml b/quickstep/res/values-fa/cr_strings.xml
+new file mode 100644
+index 000000000..a7f894555
+--- /dev/null
++++ b/quickstep/res/values-fa/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">بستن برنامه</string>
++
++</resources>
+diff --git a/quickstep/res/values-fi/cr_strings.xml b/quickstep/res/values-fi/cr_strings.xml
+new file mode 100644
+index 000000000..dc766cca5
+--- /dev/null
++++ b/quickstep/res/values-fi/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Lopeta</string>
++
++</resources>
+diff --git a/quickstep/res/values-fr-rCA/cr_strings.xml b/quickstep/res/values-fr-rCA/cr_strings.xml
+new file mode 100644
+index 000000000..7008de26f
+--- /dev/null
++++ b/quickstep/res/values-fr-rCA/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Fermer</string>
++
++</resources>
+diff --git a/quickstep/res/values-fr/cr_strings.xml b/quickstep/res/values-fr/cr_strings.xml
+new file mode 100644
+index 000000000..7008de26f
+--- /dev/null
++++ b/quickstep/res/values-fr/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Fermer</string>
++
++</resources>
+diff --git a/quickstep/res/values-gl/cr_strings.xml b/quickstep/res/values-gl/cr_strings.xml
+new file mode 100644
+index 000000000..4169b41ee
+--- /dev/null
++++ b/quickstep/res/values-gl/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Pechar</string>
++
++</resources>
+diff --git a/quickstep/res/values-gu/cr_strings.xml b/quickstep/res/values-gu/cr_strings.xml
+new file mode 100644
+index 000000000..50e90e039
+--- /dev/null
++++ b/quickstep/res/values-gu/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">એપ બંધ કરો</string>
++
++</resources>
+diff --git a/quickstep/res/values-hi/cr_strings.xml b/quickstep/res/values-hi/cr_strings.xml
+new file mode 100644
+index 000000000..f1cedef19
+--- /dev/null
++++ b/quickstep/res/values-hi/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ऐप बंद करें</string>
++
++</resources>
+diff --git a/quickstep/res/values-hr/cr_strings.xml b/quickstep/res/values-hr/cr_strings.xml
+new file mode 100644
+index 000000000..7df67ea1d
+--- /dev/null
++++ b/quickstep/res/values-hr/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Zatvori</string>
++
++</resources>
+diff --git a/quickstep/res/values-hu/cr_strings.xml b/quickstep/res/values-hu/cr_strings.xml
+new file mode 100644
+index 000000000..cb9310ade
+--- /dev/null
++++ b/quickstep/res/values-hu/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Leállítás</string>
++
++</resources>
+diff --git a/quickstep/res/values-hy/cr_strings.xml b/quickstep/res/values-hy/cr_strings.xml
+new file mode 100644
+index 000000000..f4078c20e
+--- /dev/null
++++ b/quickstep/res/values-hy/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Փակել</string>
++
++</resources>
+diff --git a/quickstep/res/values-in/cr_strings.xml b/quickstep/res/values-in/cr_strings.xml
+new file mode 100644
+index 000000000..b2a7eb90b
+--- /dev/null
++++ b/quickstep/res/values-in/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Tutup</string>
++
++</resources>
+diff --git a/quickstep/res/values-is/cr_strings.xml b/quickstep/res/values-is/cr_strings.xml
+new file mode 100644
+index 000000000..cf762e2e8
+--- /dev/null
++++ b/quickstep/res/values-is/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Loka appi</string>
++
++</resources>
+diff --git a/quickstep/res/values-it/cr_strings.xml b/quickstep/res/values-it/cr_strings.xml
+new file mode 100644
+index 000000000..a69d28a14
+--- /dev/null
++++ b/quickstep/res/values-it/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Chiudi app</string>
++
++</resources>
+diff --git a/quickstep/res/values-iw/cr_strings.xml b/quickstep/res/values-iw/cr_strings.xml
+new file mode 100644
+index 000000000..5f82ca806
+--- /dev/null
++++ b/quickstep/res/values-iw/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">סגור</string>
++
++</resources>
+diff --git a/quickstep/res/values-ja/cr_strings.xml b/quickstep/res/values-ja/cr_strings.xml
+new file mode 100644
+index 000000000..a64f1d583
+--- /dev/null
++++ b/quickstep/res/values-ja/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">アプリを終了</string>
++
++</resources>
+diff --git a/quickstep/res/values-ka/cr_strings.xml b/quickstep/res/values-ka/cr_strings.xml
+new file mode 100644
+index 000000000..aeb26af16
+--- /dev/null
++++ b/quickstep/res/values-ka/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">აპის დახურვა</string>
++
++</resources>
+diff --git a/quickstep/res/values-kk/cr_strings.xml b/quickstep/res/values-kk/cr_strings.xml
+new file mode 100644
+index 000000000..bcfa86381
+--- /dev/null
++++ b/quickstep/res/values-kk/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Жабу</string>
++
++</resources>
+diff --git a/quickstep/res/values-km/cr_strings.xml b/quickstep/res/values-km/cr_strings.xml
+new file mode 100644
+index 000000000..64075f7ae
+--- /dev/null
++++ b/quickstep/res/values-km/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">បញ្ចប់</string>
++
++</resources>
+diff --git a/quickstep/res/values-kn/cr_strings.xml b/quickstep/res/values-kn/cr_strings.xml
+new file mode 100644
+index 000000000..e26e93569
+--- /dev/null
++++ b/quickstep/res/values-kn/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ಆ್ಯಪ್ ಮುಚ್ಚಿ</string>
++
++</resources>
+diff --git a/quickstep/res/values-ko/cr_strings.xml b/quickstep/res/values-ko/cr_strings.xml
+new file mode 100644
+index 000000000..8afaab156
+--- /dev/null
++++ b/quickstep/res/values-ko/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">앱 종료</string>
++
++</resources>
+diff --git a/quickstep/res/values-ky/cr_strings.xml b/quickstep/res/values-ky/cr_strings.xml
+new file mode 100644
+index 000000000..d812dac59
+--- /dev/null
++++ b/quickstep/res/values-ky/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Жабуу</string>
++
++</resources>
+diff --git a/quickstep/res/values-lo/cr_strings.xml b/quickstep/res/values-lo/cr_strings.xml
+new file mode 100644
+index 000000000..afeaabe37
+--- /dev/null
++++ b/quickstep/res/values-lo/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ປິດແອັບ</string>
++
++</resources>
+diff --git a/quickstep/res/values-lt/cr_strings.xml b/quickstep/res/values-lt/cr_strings.xml
+new file mode 100644
+index 000000000..0bacc3f93
+--- /dev/null
++++ b/quickstep/res/values-lt/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Uždaryti</string>
++
++</resources>
+diff --git a/quickstep/res/values-lv/cr_strings.xml b/quickstep/res/values-lv/cr_strings.xml
+new file mode 100644
+index 000000000..d1f8f94df
+--- /dev/null
++++ b/quickstep/res/values-lv/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Aizvērt</string>
++
++</resources>
+diff --git a/quickstep/res/values-mk/cr_strings.xml b/quickstep/res/values-mk/cr_strings.xml
+new file mode 100644
+index 000000000..7461ad0a2
+--- /dev/null
++++ b/quickstep/res/values-mk/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Затвори</string>
++
++</resources>
+diff --git a/quickstep/res/values-ml/cr_strings.xml b/quickstep/res/values-ml/cr_strings.xml
+new file mode 100644
+index 000000000..5631c497e
+--- /dev/null
++++ b/quickstep/res/values-ml/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">അവസാനിപ്പിക്കുക</string>
++
++</resources>
+diff --git a/quickstep/res/values-mn/cr_strings.xml b/quickstep/res/values-mn/cr_strings.xml
+new file mode 100644
+index 000000000..8e27b3dd5
+--- /dev/null
++++ b/quickstep/res/values-mn/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Аппыг хаах</string>
++
++</resources>
+diff --git a/quickstep/res/values-mr/cr_strings.xml b/quickstep/res/values-mr/cr_strings.xml
+new file mode 100644
+index 000000000..5c68dd872
+--- /dev/null
++++ b/quickstep/res/values-mr/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">अॅप बंद करा</string>
++
++</resources>
+diff --git a/quickstep/res/values-ms/cr_strings.xml b/quickstep/res/values-ms/cr_strings.xml
+new file mode 100644
+index 000000000..8a78d829c
+--- /dev/null
++++ b/quickstep/res/values-ms/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Tutup apl</string>
++
++</resources>
+diff --git a/quickstep/res/values-my/cr_strings.xml b/quickstep/res/values-my/cr_strings.xml
+new file mode 100644
+index 000000000..9943379d4
+--- /dev/null
++++ b/quickstep/res/values-my/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">အက်ပ်ကို ပိတ်ရန်</string>
++
++</resources>
+diff --git a/quickstep/res/values-nb/cr_strings.xml b/quickstep/res/values-nb/cr_strings.xml
+new file mode 100644
+index 000000000..1897f44f3
+--- /dev/null
++++ b/quickstep/res/values-nb/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Avslutt</string>
++
++</resources>
+diff --git a/quickstep/res/values-ne/cr_strings.xml b/quickstep/res/values-ne/cr_strings.xml
+new file mode 100644
+index 000000000..871b53c44
+--- /dev/null
++++ b/quickstep/res/values-ne/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">बन्द गर्नुहोस्</string>
++
++</resources>
+diff --git a/quickstep/res/values-nl/cr_strings.xml b/quickstep/res/values-nl/cr_strings.xml
+new file mode 100644
+index 000000000..d13f9027c
+--- /dev/null
++++ b/quickstep/res/values-nl/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Sluiten</string>
++
++</resources>
+diff --git a/quickstep/res/values-or/cr_strings.xml b/quickstep/res/values-or/cr_strings.xml
+new file mode 100644
+index 000000000..806b0817b
+--- /dev/null
++++ b/quickstep/res/values-or/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ଆପ୍ ବନ୍ଦ କରନ୍ତୁ</string>
++
++</resources>
+diff --git a/quickstep/res/values-pa/cr_strings.xml b/quickstep/res/values-pa/cr_strings.xml
+new file mode 100644
+index 000000000..2931e6a8f
+--- /dev/null
++++ b/quickstep/res/values-pa/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ਐਪ ਬੰਦ ਕਰੋ</string>
++
++</resources>
+diff --git a/quickstep/res/values-pl/cr_strings.xml b/quickstep/res/values-pl/cr_strings.xml
+new file mode 100644
+index 000000000..dff9343b4
+--- /dev/null
++++ b/quickstep/res/values-pl/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Zakończ</string>
++
++</resources>
+diff --git a/quickstep/res/values-pt-rPT/cr_strings.xml b/quickstep/res/values-pt-rPT/cr_strings.xml
+new file mode 100644
+index 000000000..285e06a07
+--- /dev/null
++++ b/quickstep/res/values-pt-rPT/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Encerrar</string>
++
++</resources>
+diff --git a/quickstep/res/values-pt/cr_strings.xml b/quickstep/res/values-pt/cr_strings.xml
+new file mode 100644
+index 000000000..285e06a07
+--- /dev/null
++++ b/quickstep/res/values-pt/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Encerrar</string>
++
++</resources>
+diff --git a/quickstep/res/values-ro/cr_strings.xml b/quickstep/res/values-ro/cr_strings.xml
+new file mode 100644
+index 000000000..0e6144620
+--- /dev/null
++++ b/quickstep/res/values-ro/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Închide</string>
++
++</resources>
+diff --git a/quickstep/res/values-ru/cr_strings.xml b/quickstep/res/values-ru/cr_strings.xml
+new file mode 100644
+index 000000000..43b09b4cc
+--- /dev/null
++++ b/quickstep/res/values-ru/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Закрыть</string>
++
++</resources>
+diff --git a/quickstep/res/values-si/cr_strings.xml b/quickstep/res/values-si/cr_strings.xml
+new file mode 100644
+index 000000000..ee3aef8b6
+--- /dev/null
++++ b/quickstep/res/values-si/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">යෙදුම වසන්න</string>
++
++</resources>
+diff --git a/quickstep/res/values-sk/cr_strings.xml b/quickstep/res/values-sk/cr_strings.xml
+new file mode 100644
+index 000000000..89a763558
+--- /dev/null
++++ b/quickstep/res/values-sk/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Ukončiť</string>
++
++</resources>
+diff --git a/quickstep/res/values-sl/cr_strings.xml b/quickstep/res/values-sl/cr_strings.xml
+new file mode 100644
+index 000000000..7415e6b0c
+--- /dev/null
++++ b/quickstep/res/values-sl/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Zapri</string>
++
++</resources>
+diff --git a/quickstep/res/values-sq/cr_strings.xml b/quickstep/res/values-sq/cr_strings.xml
+new file mode 100644
+index 000000000..6dafb3b22
+--- /dev/null
++++ b/quickstep/res/values-sq/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Mbyll</string>
++
++</resources>
+diff --git a/quickstep/res/values-sr/cr_strings.xml b/quickstep/res/values-sr/cr_strings.xml
+new file mode 100644
+index 000000000..7461ad0a2
+--- /dev/null
++++ b/quickstep/res/values-sr/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Затвори</string>
++
++</resources>
+diff --git a/quickstep/res/values-sv/cr_strings.xml b/quickstep/res/values-sv/cr_strings.xml
+new file mode 100644
+index 000000000..fcad60763
+--- /dev/null
++++ b/quickstep/res/values-sv/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Avsluta</string>
++
++</resources>
+diff --git a/quickstep/res/values-sw/cr_strings.xml b/quickstep/res/values-sw/cr_strings.xml
+new file mode 100644
+index 000000000..ed1b0b668
+--- /dev/null
++++ b/quickstep/res/values-sw/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Funga</string>
++
++</resources>
+diff --git a/quickstep/res/values-ta/cr_strings.xml b/quickstep/res/values-ta/cr_strings.xml
+new file mode 100644
+index 000000000..69d904f2c
+--- /dev/null
++++ b/quickstep/res/values-ta/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">மூடு</string>
++
++</resources>
+diff --git a/quickstep/res/values-te/cr_strings.xml b/quickstep/res/values-te/cr_strings.xml
+new file mode 100644
+index 000000000..63a9de03d
+--- /dev/null
++++ b/quickstep/res/values-te/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">మూసివేయి</string>
++
++</resources>
+diff --git a/quickstep/res/values-th/cr_strings.xml b/quickstep/res/values-th/cr_strings.xml
+new file mode 100644
+index 000000000..3f48fbfc3
+--- /dev/null
++++ b/quickstep/res/values-th/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ปิดแอป</string>
++
++</resources>
+diff --git a/quickstep/res/values-tl/cr_strings.xml b/quickstep/res/values-tl/cr_strings.xml
+new file mode 100644
+index 000000000..dfd9ec7ae
+--- /dev/null
++++ b/quickstep/res/values-tl/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Isara</string>
++
++</resources>
+diff --git a/quickstep/res/values-tr/cr_strings.xml b/quickstep/res/values-tr/cr_strings.xml
+new file mode 100644
+index 000000000..7c2692c4e
+--- /dev/null
++++ b/quickstep/res/values-tr/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Kapat</string>
++
++</resources>
+diff --git a/quickstep/res/values-uk/cr_strings.xml b/quickstep/res/values-uk/cr_strings.xml
+new file mode 100644
+index 000000000..994e1a11f
+--- /dev/null
++++ b/quickstep/res/values-uk/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Закрити</string>
++
++</resources>
+diff --git a/quickstep/res/values-ur/cr_strings.xml b/quickstep/res/values-ur/cr_strings.xml
+new file mode 100644
+index 000000000..c347db3a4
+--- /dev/null
++++ b/quickstep/res/values-ur/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">ایپ بند کریں</string>
++
++</resources>
+diff --git a/quickstep/res/values-uz/cr_strings.xml b/quickstep/res/values-uz/cr_strings.xml
+new file mode 100644
+index 000000000..9a258fcf1
+--- /dev/null
++++ b/quickstep/res/values-uz/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Yopish</string>
++
++</resources>
+diff --git a/quickstep/res/values-vi/cr_strings.xml b/quickstep/res/values-vi/cr_strings.xml
+new file mode 100644
+index 000000000..4f231d7c9
+--- /dev/null
++++ b/quickstep/res/values-vi/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Đóng</string>
++
++</resources>
+diff --git a/quickstep/res/values-zh-rCN/cr_strings.xml b/quickstep/res/values-zh-rCN/cr_strings.xml
+new file mode 100644
+index 000000000..125987ba7
+--- /dev/null
++++ b/quickstep/res/values-zh-rCN/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">结束应用</string>
++
++</resources>
+diff --git a/quickstep/res/values-zh-rHK/cr_strings.xml b/quickstep/res/values-zh-rHK/cr_strings.xml
+new file mode 100644
+index 000000000..7772a63f3
+--- /dev/null
++++ b/quickstep/res/values-zh-rHK/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">結束</string>
++
++</resources>
+diff --git a/quickstep/res/values-zh-rTW/cr_strings.xml b/quickstep/res/values-zh-rTW/cr_strings.xml
+new file mode 100644
+index 000000000..7772a63f3
+--- /dev/null
++++ b/quickstep/res/values-zh-rTW/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">結束</string>
++
++</resources>
+diff --git a/quickstep/res/values-zu/cr_strings.xml b/quickstep/res/values-zu/cr_strings.xml
+new file mode 100644
+index 000000000..e35796501
+--- /dev/null
++++ b/quickstep/res/values-zu/cr_strings.xml
+@@ -0,0 +1,5 @@
++<resources>
++
++    <string name="recents_kill_app">Vala</string>
++
++</resources>
+-- 
+2.56.1
+
