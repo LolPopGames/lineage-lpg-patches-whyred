@@ -1,0 +1,124 @@
+From d75602d0bb12500adb013854cce7ef1eb10e6088 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 00:22:13 +0200
+Subject: [PATCH] feat: setup for lineage-18.1
+
+---
+ app/build.gradle.kts                          |  2 +-
+ .../org/lineageos/aperture/CameraActivity.kt  | 35 +++++++++++++++----
+ 2 files changed, 30 insertions(+), 7 deletions(-)
+
+diff --git a/app/build.gradle.kts b/app/build.gradle.kts
+index 73f656f..29e493b 100644
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -21,7 +21,7 @@ android {
+         applicationId = "org.lineageos.aperture"
+         minSdk = 26
+         targetSdk = 36
+-        versionCode = 1
++        versionCode = 30
+         versionName = "1.0"
+     }
+ 
+diff --git a/app/src/main/java/org/lineageos/aperture/CameraActivity.kt b/app/src/main/java/org/lineageos/aperture/CameraActivity.kt
+index 5d3c6fa..3643f0b 100644
+--- a/app/src/main/java/org/lineageos/aperture/CameraActivity.kt
++++ b/app/src/main/java/org/lineageos/aperture/CameraActivity.kt
+@@ -81,6 +81,8 @@ import kotlinx.coroutines.flow.collectLatest
+ import kotlinx.coroutines.guava.await
+ import kotlinx.coroutines.launch
+ import kotlinx.coroutines.withContext
++import kotlinx.coroutines.Job
++import kotlinx.coroutines.delay
+ import org.lineageos.aperture.ext.camera2CameraControl
+ import org.lineageos.aperture.ext.flashMode
+ import org.lineageos.aperture.ext.mapToRange
+@@ -192,6 +194,9 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+      * The currently shown URI.
+      */
+     private var galleryButtonUri: Uri? = null
++    private var streamRecoveryAttempts = 0
++    private var streamRecoveryJob: Job? = null
++    private var lastCameraConfiguration: CameraConfiguration? = null
+ 
+     /**
+      * Medias captured from secure activity will be stored here
+@@ -474,6 +479,8 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+         viewFinder.previewStreamState.observe(this) {
+             when (it) {
+                 PreviewView.StreamState.STREAMING -> {
++                    streamRecoveryAttempts = 0
++
+                     // Show grid
+                     gridView.alpha = 1f
+                     gridView.previewView = viewFinder
+@@ -633,6 +640,8 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+     }
+ 
+     override fun onDestroy() {
++        streamRecoveryJob?.cancel()
++
+         // Detach CameraController from ScreenFlashView
+         screenFlashView.setController(null)
+ 
+@@ -708,6 +717,7 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+ 
+         launch {
+             viewModel.cameraConfiguration.collectLatest { cameraConfiguration ->
++                lastCameraConfiguration = cameraConfiguration
+                 bindCameraUseCases(cameraConfiguration)
+             }
+         }
+@@ -808,14 +818,26 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+                         }
+ 
+                         CameraXCameraState.ERROR_OTHER_RECOVERABLE_ERROR -> {
+-                            // Warn the user and don't do anything
+-                            showToast(R.string.error_other_recoverable_error)
++                            // Don't warn the user so as not to piss him off
+                         }
+ 
+                         CameraXCameraState.ERROR_STREAM_CONFIG -> {
+-                            // CameraX use case misconfiguration, no way to recover
+-                            showToast(R.string.error_stream_config)
+-                            finish()
++                            if (streamRecoveryAttempts < MAX_STREAM_RECOVERY_ATTEMPTS) {
++                                streamRecoveryAttempts++
++                                showToast(R.string.error_other_recoverable_error)
++                                streamRecoveryJob?.cancel()
++                                streamRecoveryJob = lifecycleScope.launch {
++                                    delay(100L)
++                                    lastCameraConfiguration?.let { cfg ->
++                                        if (viewModel.cameraState.value == CameraState.IDLE) {
++                                            bindCameraUseCases(cfg)
++                                        }
++                                    }
++                                }
++                            } else {
++                                showToast(R.string.error_stream_config)
++                                finish()
++                            }
+                         }
+ 
+                         CameraXCameraState.ERROR_CAMERA_DISABLED -> {
+@@ -841,7 +863,7 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+                             // critical
+                             when (it.type) {
+                                 CameraXCameraState.ErrorType.RECOVERABLE -> {
+-                                    showToast(R.string.error_unknown_recoverable)
++                                    // Don't warn the user so as not to piss him off
+                                 }
+ 
+                                 CameraXCameraState.ErrorType.CRITICAL -> {
+@@ -2097,6 +2119,7 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
+         // app expects a photo to be returned inline, rather than providing an output URI.)
+         // https://developer.android.com/guide/components/activities/parcelables-and-bundles#sdbp
+         private const val SINGLE_CAPTURE_INLINE_MAX_SIDE_LEN_PIXELS = 256
++        private const val MAX_STREAM_RECOVERY_ATTEMPTS = 2
+ 
+         private val EXPOSURE_LEVEL_FORMATTER = DecimalFormat("+#;-#")
+     }
+-- 
+2.56.1
+

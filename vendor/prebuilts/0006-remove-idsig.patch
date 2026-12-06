@@ -1,0 +1,23 @@
+From 8edc7eec2b911d8dfdf9ab496e171c1bc34f58c6 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Sun, 6 Dec 2026 12:51:12 +0200
+Subject: [PATCH 6/6] remove idsig
+
+Change-Id: I7e128c6cf655af03642aa613756f6c0be2227bab
+---
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/.gitignore b/.gitignore
+index 27e9c7a..ba13c42 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -1,4 +1,5 @@
+ *.apk
++*.apk.idsig
+ Aperture/
+ Etar/
+ Glimpse/
+-- 
+2.56.1
+

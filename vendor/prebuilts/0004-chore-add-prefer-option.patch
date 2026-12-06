@@ -1,7 +1,7 @@
 From e95eab233ab3555402818fcbe2100cd958266e04 Mon Sep 17 00:00:00 2001
 From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
 Date: Tue, 1 Dec 2026 02:11:51 +0200
-Subject: [PATCH] chore: add "prefer" option
+Subject: [PATCH 4/6] chore: add "prefer" option
 
 Change-Id: Ib677b1232a6e37e86b6f3b345be614de81c538ec
 ---

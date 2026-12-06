@@ -1,7 +1,7 @@
 From d6bdea93af3592fc3152d4351547c96b52c2920b Mon Sep 17 00:00:00 2001
 From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
 Date: Tue, 1 Dec 2026 00:44:50 +0200
-Subject: [PATCH] feat: add Jelly and Recorder
+Subject: [PATCH 2/6] feat: add Jelly and Recorder
 
 Change-Id: I853d743bd2dbda290378543fc17df59f80fc60a1
 ---

@@ -1,0 +1,24 @@
+From 74ba8b420e38327929d0597a51e774244d67c1f8 Mon Sep 17 00:00:00 2001
+From: LolPopGames <157955292+LolPopGames@users.noreply.github.com>
+Date: Tue, 1 Dec 2026 01:13:38 +0200
+Subject: [PATCH] fix: fix package name in AndroidManifest
+
+---
+ app/src/main/AndroidManifest.xml | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/app/src/main/AndroidManifest.xml b/app/src/main/AndroidManifest.xml
+index 55386dc6..83e96b69 100644
+--- a/app/src/main/AndroidManifest.xml
++++ b/app/src/main/AndroidManifest.xml
+@@ -19,7 +19,6 @@
+ -->
+ <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:tools="http://schemas.android.com/tools"
+-    package="org.lineageos.etar"
+     android:installLocation="auto">
+ 
+     <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+-- 
+2.56.1
+
